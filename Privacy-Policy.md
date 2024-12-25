@@ -1,0 +1,1 @@
+AdCrunch does not collect any data.
